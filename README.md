@@ -1,10 +1,23 @@
 # OPEN WORLD · City Relay
 
-A playable Three.js open-world driving game with a timed City Relay, five city hubs, exploration, local jobs, farming and a garage.
+An original Three.js browser driving and exploration game. Race through the gates of Los Santos, time the green signals, choose a shortcut or outer loop, and earn a medal. Then explore Miami, Liberty City, Sunridge and Harbor Point, take local jobs, farm and visit the garage.
 
-## Run locally
+## Play
 
-Install Node.js 20.19+ or 22.12+, then run the following in this folder.
+Open the published GitHub Pages URL after enabling Pages. The game runs in a WebGL-capable desktop or mobile browser. No account, installation or payment is needed to play.
+
+The opening screen offers City Relay and free exploration. Drive with WASD or arrow keys, brake with Space and exit with E. On mobile, use the left stick to steer and the right buttons for acceleration, reverse and braking. On foot, use Shift to run, Space to jump, E to interact and Tab to switch characters. Drag the world to look on touch devices. M opens the map, P opens tasks and Esc pauses.
+
+## Publish on GitHub Pages
+
+1. Extract the ZIP and upload the **contents** to the root of your GitHub repository. The root should contain `index.html`, `docs` and `source`.
+2. In the repository, open **Settings → Pages**. Under **Build and deployment**, choose **Deploy from a branch**.
+3. Choose your main branch and the `/docs` folder, then save.
+4. Open the Pages URL shown by GitHub once deployment finishes. Test it in a private browser window.
+
+## Develop
+
+The editable project is in `source`. Install Node.js 20.19+ or 22.12+, then run the following from that directory.
 
 ```sh
 npm install
@@ -12,18 +25,8 @@ npm test
 npm run dev
 ```
 
-For a standalone build, run `npm run build` and open `OPEN-WORLD.html`. A WebGL-capable browser is required.
+To rebuild the static site after editing, run `npm run build` and then `node publish.mjs` from `source`. Commit the updated `index.html` and `docs/index.html` too.
 
-## Play
+Three.js is MIT-licensed. See `source/THIRD_PARTY_NOTICES.txt`. All game geometry, music and effects are generated in code. The city layouts are original procedural designs. This project has no affiliation with any other game publisher.
 
-Choose **Play City Relay** to drive through the gates of Los Santos and return before time runs out. Select Market Cut or Outer Loop in the City Relay panel. Earn medals and credits and beat your best time. Choose **Explore open world** for free roam.
-
-Use WASD or arrows to drive, Space to brake, and E to exit. On foot, use Shift to run, Space to jump, E to interact, and Tab to switch characters. Touch devices use the left stick and separate action buttons. M opens the map, P opens tasks, and Esc pauses.
-
-The city hubs are Miami, Los Santos, Liberty City, Sunridge and Harbor Point. Travel from the field menu. Local jobs, the Los Santos farm, the Miami home, contacts, the garage and the vehicle store remain available.
-
-## Publish
-
-The GitHub package includes a static `docs/index.html` and root `index.html`. After editing the source in that package, run `npm run publish:site` from its `source` directory to rebuild both files.
-
-In the GitHub package, see the root README and CHALLENGE-GUIDE.md for publishing and challenge notes. Three.js is MIT-licensed. Its notice is in `THIRD_PARTY_NOTICES.txt` and the standalone HTML.
+See [CHALLENGE-GUIDE.md](CHALLENGE-GUIDE.md) for the pitch and submission requirements.
