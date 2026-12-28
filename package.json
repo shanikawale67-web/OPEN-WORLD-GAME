@@ -1,0 +1,15 @@
+{
+  "name": "open-world-city-relay",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build --base ./ && node pack.mjs",
+    "publish:site": "npm run build && node publish.mjs",
+    "start": "node server.mjs",
+    "test": "node --test tests/*.test.js"
+  },
+  "dependencies": { "three": "0.180.0" },
+  "devDependencies": { "vite": "7.3.8" }
+}
